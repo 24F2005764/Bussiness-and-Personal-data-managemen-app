@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Diary of Chitragupta</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <div id="lock-screen">
+    <div class="lock-card">
+      <h1 class="regal-title">Diary of Chitragupta</h1>
+      <div class="title-ornament"><span></span><i></i><span></span></div>
+      <p class="sub" id="lock-sub">Enter your master password</p>
+      <form id="unlock-form">
+        <input type="password" id="password-input" placeholder="Password" autofocus />
+        <ul class="pw-rules hidden" id="pw-rules"></ul>
+        <div class="field" id="confirm-field">
+          <input type="password" id="confirm-input" placeholder="Confirm password" />
+        </div>
+        <button type="submit" id="unlock-btn">Unlock</button>
+      </form>
+      <div class="error-text" id="lock-error"></div>
+      <button type="button" class="link-btn lock-restore" id="restore-link">Restore from a backup file</button>
+      <div class="hint-text" id="hint-text">
+        There's no password recovery — this is what keeps the data safe if the
+        laptop is lost. Store this password somewhere separate and safe.
+      </div>
+    </div>
+  </div>
+
+  <div id="app-shell">
+    <div class="top-banner">
+      <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle menu">☰</button>
+      <h1 class="regal-title">Diary of Chitragupta</h1>
+      <div class="title-ornament"><span></span><i></i><span></span></div>
+    </div>
+    <div class="body-row">
+      <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+      <div class="sidebar" id="sidebar-nav"></div>
+      <div class="main-content" id="main-content"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
